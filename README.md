@@ -117,7 +117,7 @@
 * [Shippori Mincho](https://fonts.google.com/specimen/Shippori+Mincho)
 
 ## デザインカンプ
-[Figmaページ](https://www.figma.com/design/b0P1DBetkNb2B8MXXm0zrc/blog?node-id=2391-1375)（Figmaページへのリンクです。閲覧のみ可能です。）
+[Figmaページ](https://www.figma.com/design/B4gzoiWe0H4z5ACXaFNGBp/cafe-palette?node-id=0-1&t=gtmGnMBFTKoOYzah-1)（Figmaページへのリンクです。閲覧のみ可能です。）
 
 ## 各画面・機能紹介
 
